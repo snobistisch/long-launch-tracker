@@ -1,811 +1,811 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T07:03:42.601Z",
+    "generatedAt": "2026-12-22T14:59:36.361Z",
     "indexedThroughBlock": 52022075,
     "nextBlock": 52022076,
     "source": "LONG GraphQL backfill + Robinhood Chain RPC + Robinhood /rhj"
   },
   "quotes": {
     "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": {
-      "rawBidUsd": "153.18",
-      "rawAskUsd": "153.22",
+      "rawBidUsd": "149.48",
+      "rawAskUsd": "149.53",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "153.18000000",
-      "adjustedAskUsd": "153.22000000",
-      "adjustedMidUsd": "153.20000000",
-      "generatedAt": "2026-12-22T07:02:41.315895445Z"
+      "adjustedBidUsd": "149.48000000",
+      "adjustedAskUsd": "149.53000000",
+      "adjustedMidUsd": "149.50500000",
+      "generatedAt": "2026-12-22T14:58:22.086377682Z"
     },
     "0xad25ac6c84d497db898fa1e8387bf6af3532a1c4": {
-      "rawBidUsd": "83.24",
-      "rawAskUsd": "83.32",
+      "rawBidUsd": "83.44",
+      "rawAskUsd": "83.47",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "83.24000000",
-      "adjustedAskUsd": "83.32000000",
-      "adjustedMidUsd": "83.28000000",
-      "generatedAt": "2026-12-22T07:02:29.335023802Z"
+      "adjustedBidUsd": "83.44000000",
+      "adjustedAskUsd": "83.47000000",
+      "adjustedMidUsd": "83.45500000",
+      "generatedAt": "2026-12-22T14:58:31.271736989Z"
     },
     "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc": {
-      "rawBidUsd": "482.83",
-      "rawAskUsd": "483.06",
+      "rawBidUsd": "468.7",
+      "rawAskUsd": "468.84",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "482.83000000",
-      "adjustedAskUsd": "483.06000000",
-      "adjustedMidUsd": "482.94500000",
-      "generatedAt": "2026-12-22T07:02:33.116677168Z"
+      "adjustedBidUsd": "468.70000000",
+      "adjustedAskUsd": "468.84000000",
+      "adjustedMidUsd": "468.77000000",
+      "generatedAt": "2026-12-22T14:58:30.805292842Z"
     },
     "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68": {
-      "rawBidUsd": "672.29",
-      "rawAskUsd": "672.43",
+      "rawBidUsd": "667.49",
+      "rawAskUsd": "667.53",
       "currentMultiplier": "1.001904344008846442",
-      "adjustedBidUsd": "673.57027143",
-      "adjustedAskUsd": "673.71053804",
-      "adjustedMidUsd": "673.64040474",
-      "generatedAt": "2026-12-22T07:02:35.823085544Z"
+      "adjustedBidUsd": "668.76113058",
+      "adjustedAskUsd": "668.80120676",
+      "adjustedMidUsd": "668.78116867",
+      "generatedAt": "2026-12-22T14:58:33.900638022Z"
     },
     "0x12f190a9f9d7d37a250758b26824b97ce941bf54": {
-      "rawBidUsd": "270.16",
-      "rawAskUsd": "270.23",
+      "rawBidUsd": "270.73",
+      "rawAskUsd": "270.78",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "270.16000000",
-      "adjustedAskUsd": "270.23000000",
-      "adjustedMidUsd": "270.19500000",
-      "generatedAt": "2026-12-22T07:02:46.486025644Z"
+      "adjustedBidUsd": "270.73000000",
+      "adjustedAskUsd": "270.78000000",
+      "adjustedMidUsd": "270.75500000",
+      "generatedAt": "2026-12-22T14:58:30.147858873Z"
     },
     "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5": {
-      "rawBidUsd": "45.6",
-      "rawAskUsd": "45.64",
+      "rawBidUsd": "45.49",
+      "rawAskUsd": "45.58",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "45.60000000",
-      "adjustedAskUsd": "45.64000000",
-      "adjustedMidUsd": "45.62000000",
-      "generatedAt": "2026-12-22T07:02:46.104027914Z"
+      "adjustedBidUsd": "45.49000000",
+      "adjustedAskUsd": "45.58000000",
+      "adjustedMidUsd": "45.53500000",
+      "generatedAt": "2026-12-22T14:58:30.624316570Z"
     },
     "0x6330d8c3178a418788df01a47479c0ce7ccf450b": {
-      "rawBidUsd": "95.63",
-      "rawAskUsd": "95.74",
+      "rawBidUsd": "95.2",
+      "rawAskUsd": "95.35",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "95.63000000",
-      "adjustedAskUsd": "95.74000000",
-      "adjustedMidUsd": "95.68500000",
-      "generatedAt": "2026-12-22T07:02:52.046280343Z"
+      "adjustedBidUsd": "95.20000000",
+      "adjustedAskUsd": "95.35000000",
+      "adjustedMidUsd": "95.27500000",
+      "generatedAt": "2026-12-22T14:58:45.912989644Z"
     },
     "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3": {
-      "rawBidUsd": "52.52",
-      "rawAskUsd": "52.55",
+      "rawBidUsd": "53.13",
+      "rawAskUsd": "53.17",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "52.52000000",
-      "adjustedAskUsd": "52.55000000",
-      "adjustedMidUsd": "52.53500000",
-      "generatedAt": "2026-12-22T07:02:49.643079655Z"
+      "adjustedBidUsd": "53.13000000",
+      "adjustedAskUsd": "53.17000000",
+      "adjustedMidUsd": "53.15000000",
+      "generatedAt": "2026-12-22T14:58:46.370523299Z"
     },
     "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9": {
-      "rawBidUsd": "344.05",
-      "rawAskUsd": "344.14",
+      "rawBidUsd": "343.16",
+      "rawAskUsd": "343.22",
       "currentMultiplier": "1.001090616965388660",
-      "adjustedBidUsd": "344.42522677",
-      "adjustedAskUsd": "344.51532492",
-      "adjustedMidUsd": "344.47027585",
-      "generatedAt": "2026-12-22T07:02:43.474286395Z"
+      "adjustedBidUsd": "343.53425612",
+      "adjustedAskUsd": "343.59432155",
+      "adjustedMidUsd": "343.56428884",
+      "generatedAt": "2026-12-22T14:58:40.100365583Z"
     },
     "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681": {
-      "rawBidUsd": "57.23",
-      "rawAskUsd": "57.25",
+      "rawBidUsd": "55.99",
+      "rawAskUsd": "56.01",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "57.23000000",
-      "adjustedAskUsd": "57.25000000",
-      "adjustedMidUsd": "57.24000000",
-      "generatedAt": "2026-12-22T07:02:47.354122257Z"
+      "adjustedBidUsd": "55.99000000",
+      "adjustedAskUsd": "56.01000000",
+      "adjustedMidUsd": "56.00000000",
+      "generatedAt": "2026-12-22T14:58:39.540569223Z"
     },
     "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3": {
-      "rawBidUsd": "290.82",
-      "rawAskUsd": "290.87",
+      "rawBidUsd": "288.17",
+      "rawAskUsd": "288.23",
       "currentMultiplier": "1.000728137618901666",
-      "adjustedBidUsd": "291.03175698",
-      "adjustedAskUsd": "291.08179339",
-      "adjustedMidUsd": "291.05677519",
-      "generatedAt": "2026-12-22T07:02:46.361753996Z"
+      "adjustedBidUsd": "288.37982742",
+      "adjustedAskUsd": "288.43987111",
+      "adjustedMidUsd": "288.40984927",
+      "generatedAt": "2026-12-22T14:58:41.863882975Z"
     },
     "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": {
-      "rawBidUsd": "135.66",
-      "rawAskUsd": "135.67",
+      "rawBidUsd": "136.29",
+      "rawAskUsd": "136.31",
       "currentMultiplier": "1.001881931119260730",
-      "adjustedBidUsd": "135.91530278",
-      "adjustedAskUsd": "135.92532159",
-      "adjustedMidUsd": "135.92031219",
-      "generatedAt": "2026-12-22T07:02:59.064914918Z"
+      "adjustedBidUsd": "136.54648839",
+      "adjustedAskUsd": "136.56652603",
+      "adjustedMidUsd": "136.55650721",
+      "generatedAt": "2026-12-22T14:58:41.276042661Z"
     },
     "0xc0d6457c16cc70d6790dd43521c899c87ce02f35": {
-      "rawBidUsd": "725.35",
-      "rawAskUsd": "725.5",
+      "rawBidUsd": "727.11",
+      "rawAskUsd": "727.44",
       "currentMultiplier": "1.001069140634572141",
-      "adjustedBidUsd": "726.12550116",
-      "adjustedAskUsd": "726.27566153",
-      "adjustedMidUsd": "726.20058135",
-      "generatedAt": "2026-12-22T07:02:58.246556058Z"
+      "adjustedBidUsd": "727.88738285",
+      "adjustedAskUsd": "728.21773566",
+      "adjustedMidUsd": "728.05255926",
+      "generatedAt": "2026-12-22T14:58:54.494959125Z"
     },
     "0x322f0929c4625ed5bad873c95208d54e1c003b2d": {
-      "rawBidUsd": "386.94",
-      "rawAskUsd": "387.07",
+      "rawBidUsd": "388.44",
+      "rawAskUsd": "388.48",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "386.94000000",
-      "adjustedAskUsd": "387.07000000",
-      "adjustedMidUsd": "387.00500000",
-      "generatedAt": "2026-12-22T07:02:48.018993126Z"
+      "adjustedBidUsd": "388.44000000",
+      "adjustedAskUsd": "388.48000000",
+      "adjustedMidUsd": "388.46000000",
+      "generatedAt": "2026-12-22T14:58:45.920905368Z"
     },
     "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": {
-      "rawBidUsd": "202.87",
-      "rawAskUsd": "202.99",
+      "rawBidUsd": "204.33",
+      "rawAskUsd": "204.58",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "202.87000000",
-      "adjustedAskUsd": "202.99000000",
-      "adjustedMidUsd": "202.93000000",
-      "generatedAt": "2026-12-22T07:02:47.144812227Z"
+      "adjustedBidUsd": "204.33000000",
+      "adjustedAskUsd": "204.58000000",
+      "adjustedMidUsd": "204.45500000",
+      "generatedAt": "2026-12-22T14:58:41.489706864Z"
     },
     "0xd917b029c761d264c6a312bbbcda868658ef86a6": {
-      "rawBidUsd": "5.05",
-      "rawAskUsd": "5.06",
+      "rawBidUsd": "5.42",
+      "rawAskUsd": "5.44",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "5.05000000",
-      "adjustedAskUsd": "5.06000000",
-      "adjustedMidUsd": "5.05500000",
-      "generatedAt": "2026-12-22T07:02:59.505424836Z"
+      "adjustedBidUsd": "5.42000000",
+      "adjustedAskUsd": "5.44000000",
+      "adjustedMidUsd": "5.43000000",
+      "generatedAt": "2026-12-22T14:58:52.279444372Z"
     },
     "0xff080c8ce2e5feadaca0da81314ae59d232d4afd": {
-      "rawBidUsd": "772.83",
-      "rawAskUsd": "772.99",
+      "rawBidUsd": "764.24",
+      "rawAskUsd": "764.43",
       "currentMultiplier": "1.000183456682946507",
-      "adjustedBidUsd": "772.97178083",
-      "adjustedAskUsd": "773.13181018",
-      "adjustedMidUsd": "773.05179551",
-      "generatedAt": "2026-12-22T07:02:58.604366778Z"
+      "adjustedBidUsd": "764.38020494",
+      "adjustedAskUsd": "764.57023979",
+      "adjustedMidUsd": "764.47522237",
+      "generatedAt": "2026-12-22T14:58:46.076379547Z"
     },
     "0xe93237c50d904957cf27e7b1133b510c669c2e74": {
-      "rawBidUsd": "461.73",
-      "rawAskUsd": "461.88",
+      "rawBidUsd": "459.65",
+      "rawAskUsd": "459.78",
       "currentMultiplier": "1.001737154378546732",
-      "adjustedBidUsd": "462.53209629",
-      "adjustedAskUsd": "462.68235686",
-      "adjustedMidUsd": "462.60722658",
-      "generatedAt": "2026-12-22T07:02:58.544499566Z"
+      "adjustedBidUsd": "460.44848301",
+      "adjustedAskUsd": "460.57870884",
+      "adjustedMidUsd": "460.51359593",
+      "generatedAt": "2026-12-22T14:58:51.810052109Z"
     },
     "0xb90a19ff0af67f7779aff50a882a9cff42446400": {
-      "rawBidUsd": "87.55",
-      "rawAskUsd": "87.57",
+      "rawBidUsd": "86",
+      "rawAskUsd": "86.02",
       "currentMultiplier": "8.000000000000000000",
-      "adjustedBidUsd": "700.40000000",
-      "adjustedAskUsd": "700.56000000",
-      "adjustedMidUsd": "700.48000000",
-      "generatedAt": "2026-12-22T07:02:53.512687141Z"
+      "adjustedBidUsd": "688.00000000",
+      "adjustedAskUsd": "688.16000000",
+      "adjustedMidUsd": "688.08000000",
+      "generatedAt": "2026-12-22T14:58:54.255214651Z"
     },
     "0xb0992820e760d836549ba69bc7598b4af75dee03": {
-      "rawBidUsd": "118.07",
-      "rawAskUsd": "118.11",
+      "rawBidUsd": "117.57",
+      "rawAskUsd": "117.68",
       "currentMultiplier": "1.004762916906792672",
-      "adjustedBidUsd": "118.63235760",
-      "adjustedAskUsd": "118.67254812",
-      "adjustedMidUsd": "118.65245286",
-      "generatedAt": "2026-12-22T07:02:50.331158Z"
+      "adjustedBidUsd": "118.12997614",
+      "adjustedAskUsd": "118.24050006",
+      "adjustedMidUsd": "118.18523810",
+      "generatedAt": "2026-12-22T14:58:56.161930940Z"
     },
     "0x1b0e319c6a659f002271b69db8a7df2f911c153e": {
-      "rawBidUsd": "20.33",
-      "rawAskUsd": "20.38",
+      "rawBidUsd": "20.41",
+      "rawAskUsd": "20.44",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "20.33000000",
-      "adjustedAskUsd": "20.38000000",
-      "adjustedMidUsd": "20.35500000",
-      "generatedAt": "2026-12-22T07:02:55.358035202Z"
+      "adjustedBidUsd": "20.41000000",
+      "adjustedAskUsd": "20.44000000",
+      "adjustedMidUsd": "20.42500000",
+      "generatedAt": "2026-12-22T14:58:47.328701670Z"
     },
     "0x05b37fb53a299a1b874a619e1c4c404d52c36f4c": {
-      "rawBidUsd": "110",
-      "rawAskUsd": "110.28",
+      "rawBidUsd": "113",
+      "rawAskUsd": "113.44",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "110.00000000",
-      "adjustedAskUsd": "110.28000000",
-      "adjustedMidUsd": "110.14000000",
-      "generatedAt": "2026-12-22T07:02:51.757313637Z"
+      "adjustedBidUsd": "113.00000000",
+      "adjustedAskUsd": "113.44000000",
+      "adjustedMidUsd": "113.22000000",
+      "generatedAt": "2026-12-22T14:58:56.312759464Z"
     },
     "0xf0c4bf4c582cb3836e98394b1d4e7b7281101be8": {
-      "rawBidUsd": "77.69",
-      "rawAskUsd": "77.97",
+      "rawBidUsd": "77.76",
+      "rawAskUsd": "77.85",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "77.69000000",
-      "adjustedAskUsd": "77.97000000",
-      "adjustedMidUsd": "77.83000000",
-      "generatedAt": "2026-12-22T07:02:59.459637218Z"
+      "adjustedBidUsd": "77.76000000",
+      "adjustedAskUsd": "77.85000000",
+      "adjustedMidUsd": "77.80500000",
+      "generatedAt": "2026-12-22T14:58:59.766583522Z"
     },
     "0x941ae714ec6d8130c7b75d67160ca08f1e7d11dd": {
-      "rawBidUsd": "340.11",
-      "rawAskUsd": "340.35",
+      "rawBidUsd": "339.25",
+      "rawAskUsd": "339.77",
       "currentMultiplier": "1.001019944360538286",
-      "adjustedBidUsd": "340.45689328",
-      "adjustedAskUsd": "340.69713806",
-      "adjustedMidUsd": "340.57701567",
-      "generatedAt": "2026-12-22T07:03:01.752984851Z"
+      "adjustedBidUsd": "339.59601612",
+      "adjustedAskUsd": "340.11654650",
+      "adjustedMidUsd": "339.85628131",
+      "generatedAt": "2026-12-22T14:58:59.285559850Z"
     },
     "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": {
-      "rawBidUsd": "729.76",
-      "rawAskUsd": "729.85",
+      "rawBidUsd": "727.16",
+      "rawAskUsd": "727.18",
       "currentMultiplier": "1.003984856563594557",
-      "adjustedBidUsd": "732.66798893",
-      "adjustedAskUsd": "732.75834756",
-      "adjustedMidUsd": "732.71316825",
-      "generatedAt": "2026-12-22T07:03:04.060597932Z"
+      "adjustedBidUsd": "730.05762830",
+      "adjustedAskUsd": "730.07770800",
+      "adjustedMidUsd": "730.06766815",
+      "generatedAt": "2026-12-22T14:58:48.479365574Z"
     },
     "0x4ea005168d7f09a7a0ba9d1def21a479950e44c2": {
-      "rawBidUsd": "1041.34",
-      "rawAskUsd": "1043.86",
+      "rawBidUsd": "1043.8",
+      "rawAskUsd": "1044.36",
       "currentMultiplier": "1.020942045028083345",
-      "adjustedBidUsd": "1063.14778917",
-      "adjustedAskUsd": "1065.72056312",
-      "adjustedMidUsd": "1064.43417615",
-      "generatedAt": "2026-12-22T07:02:59.174205092Z"
+      "adjustedBidUsd": "1065.65930660",
+      "adjustedAskUsd": "1066.23103415",
+      "adjustedMidUsd": "1065.94517038",
+      "generatedAt": "2026-12-22T14:58:49.172856471Z"
     },
     "0x9b23573b156b52565012f5ce02cdf60afbaa70be": {
-      "rawBidUsd": "40.2",
-      "rawAskUsd": "40.4",
+      "rawBidUsd": "38.98",
+      "rawAskUsd": "39.05",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "40.20000000",
-      "adjustedAskUsd": "40.40000000",
-      "adjustedMidUsd": "40.30000000",
-      "generatedAt": "2026-12-22T07:03:02.577342187Z"
+      "adjustedBidUsd": "38.98000000",
+      "adjustedAskUsd": "39.05000000",
+      "adjustedMidUsd": "39.01500000",
+      "generatedAt": "2026-12-22T14:58:54.119549890Z"
     },
     "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344": {
-      "rawBidUsd": "138.09",
-      "rawAskUsd": "138.13",
+      "rawBidUsd": "141.87",
+      "rawAskUsd": "141.91",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "138.09000000",
-      "adjustedAskUsd": "138.13000000",
-      "adjustedMidUsd": "138.11000000",
-      "generatedAt": "2026-12-22T07:03:06.494929914Z"
+      "adjustedBidUsd": "141.87000000",
+      "adjustedAskUsd": "141.91000000",
+      "adjustedMidUsd": "141.89000000",
+      "generatedAt": "2026-12-22T14:58:53.289260754Z"
     },
     "0x58ffe4a942d3885baa22d7520691f611ef09e7aa": {
-      "rawBidUsd": "344.83",
-      "rawAskUsd": "345",
+      "rawBidUsd": "342.88",
+      "rawAskUsd": "343.23",
       "currentMultiplier": "1.004422169871303846",
-      "adjustedBidUsd": "346.35489684",
-      "adjustedAskUsd": "346.52564861",
-      "adjustedMidUsd": "346.44027273",
-      "generatedAt": "2026-12-22T07:03:05.488526131Z"
+      "adjustedBidUsd": "344.39627361",
+      "adjustedAskUsd": "344.74782136",
+      "adjustedMidUsd": "344.57204749",
+      "generatedAt": "2026-12-22T14:58:49.347993967Z"
     },
     "0xeb30663bdff0622ef4e4e5cbb4e975f19f33f51d": {
-      "rawBidUsd": "90.02",
-      "rawAskUsd": "90.2",
+      "rawBidUsd": "89.98",
+      "rawAskUsd": "90.11",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "90.02000000",
-      "adjustedAskUsd": "90.20000000",
-      "adjustedMidUsd": "90.11000000",
-      "generatedAt": "2026-12-22T07:02:56.421598370Z"
+      "adjustedBidUsd": "89.98000000",
+      "adjustedAskUsd": "90.11000000",
+      "adjustedMidUsd": "90.04500000",
+      "generatedAt": "2026-12-22T14:58:53.948626110Z"
     },
     "0xec262a75e413fafd0df80480274532c79d42da09": {
-      "rawBidUsd": "57.68",
-      "rawAskUsd": "57.72",
+      "rawBidUsd": "58.69",
+      "rawAskUsd": "58.7",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "57.68000000",
-      "adjustedAskUsd": "57.72000000",
-      "adjustedMidUsd": "57.70000000",
-      "generatedAt": "2026-12-22T07:03:04.440658491Z"
+      "adjustedBidUsd": "58.69000000",
+      "adjustedAskUsd": "58.70000000",
+      "adjustedMidUsd": "58.69500000",
+      "generatedAt": "2026-12-22T14:58:51.346589478Z"
     },
     "0x822cc93ffd030293e9842c30bbd678f530701867": {
-      "rawBidUsd": "199.72",
-      "rawAskUsd": "199.9",
+      "rawBidUsd": "202.61",
+      "rawAskUsd": "203.1",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "199.72000000",
-      "adjustedAskUsd": "199.90000000",
-      "adjustedMidUsd": "199.81000000",
-      "generatedAt": "2026-12-22T07:02:56.513936044Z"
+      "adjustedBidUsd": "202.61000000",
+      "adjustedAskUsd": "203.10000000",
+      "adjustedMidUsd": "202.85500000",
+      "generatedAt": "2026-12-22T14:58:55.490742415Z"
     },
     "0xbef75684c43c4ea7bd18dd532a2244674ee8b926": {
-      "rawBidUsd": "7.55",
-      "rawAskUsd": "7.7",
+      "rawBidUsd": "7.45",
+      "rawAskUsd": "7.47",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "7.55000000",
-      "adjustedAskUsd": "7.70000000",
-      "adjustedMidUsd": "7.62500000",
-      "generatedAt": "2026-12-22T07:03:02.530078730Z"
+      "adjustedBidUsd": "7.45000000",
+      "adjustedAskUsd": "7.47000000",
+      "adjustedMidUsd": "7.46000000",
+      "generatedAt": "2026-12-22T14:58:52.802130328Z"
     },
     "0x27c99fbde9d0d2aa4f4bfb4943f237843ddf6958": {
-      "rawBidUsd": "201.56",
-      "rawAskUsd": "202.12",
+      "rawBidUsd": "198.7",
+      "rawAskUsd": "199.46",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "201.56000000",
-      "adjustedAskUsd": "202.12000000",
-      "adjustedMidUsd": "201.84000000",
-      "generatedAt": "2026-12-22T07:03:04.441246658Z"
+      "adjustedBidUsd": "198.70000000",
+      "adjustedAskUsd": "199.46000000",
+      "adjustedMidUsd": "199.08000000",
+      "generatedAt": "2026-12-22T14:58:50.351543769Z"
     },
     "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f": {
-      "rawBidUsd": "37.26",
-      "rawAskUsd": "37.28",
+      "rawBidUsd": "37.42",
+      "rawAskUsd": "37.43",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "37.26000000",
-      "adjustedAskUsd": "37.28000000",
-      "adjustedMidUsd": "37.27000000",
-      "generatedAt": "2026-12-22T07:03:04.442806947Z"
+      "adjustedBidUsd": "37.42000000",
+      "adjustedAskUsd": "37.43000000",
+      "adjustedMidUsd": "37.42500000",
+      "generatedAt": "2026-12-22T14:58:54.287583434Z"
     },
     "0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8": {
-      "rawBidUsd": "63.67",
-      "rawAskUsd": "63.7",
+      "rawBidUsd": "63.44",
+      "rawAskUsd": "63.45",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "63.67000000",
-      "adjustedAskUsd": "63.70000000",
-      "adjustedMidUsd": "63.68500000",
-      "generatedAt": "2026-12-22T07:03:12.513016059Z"
+      "adjustedBidUsd": "63.44000000",
+      "adjustedAskUsd": "63.45000000",
+      "adjustedMidUsd": "63.44500000",
+      "generatedAt": "2026-12-22T14:58:53.228341521Z"
     },
     "0xf9b46d3d1b22199d4d1025a9cedb540a33f1a2d5": {
-      "rawBidUsd": "156.26",
-      "rawAskUsd": "156.52",
+      "rawBidUsd": "158.48",
+      "rawAskUsd": "158.55",
       "currentMultiplier": "1.005385843851125089",
-      "adjustedBidUsd": "157.10159196",
-      "adjustedAskUsd": "157.36299228",
-      "adjustedMidUsd": "157.23229212",
-      "generatedAt": "2026-12-22T07:03:04.442117125Z"
+      "adjustedBidUsd": "159.33354853",
+      "adjustedAskUsd": "159.40392554",
+      "adjustedMidUsd": "159.36873704",
+      "generatedAt": "2026-12-22T14:59:06.435978166Z"
     },
     "0x47f93d52cbec7c6d2cfc080e154002370a60daea": {
-      "rawBidUsd": "1367.25",
-      "rawAskUsd": "1370.22",
+      "rawBidUsd": "1336.5",
+      "rawAskUsd": "1336.78",
       "currentMultiplier": "1.000877991671177134",
-      "adjustedBidUsd": "1368.45043411",
-      "adjustedAskUsd": "1371.42304175",
-      "adjustedMidUsd": "1369.93673793",
-      "generatedAt": "2026-12-22T07:03:07.408761988Z"
+      "adjustedBidUsd": "1337.67343587",
+      "adjustedAskUsd": "1337.95368171",
+      "adjustedMidUsd": "1337.81355879",
+      "generatedAt": "2026-12-22T14:59:01.739612887Z"
     },
     "0x9651342cea770ae9a2969ba2a52611523146aef9": {
-      "rawBidUsd": "31",
-      "rawAskUsd": "31.16",
+      "rawBidUsd": "30.7",
+      "rawAskUsd": "30.71",
       "currentMultiplier": "1.025055519837832948",
-      "adjustedBidUsd": "31.77672111",
-      "adjustedAskUsd": "31.94073000",
-      "adjustedMidUsd": "31.85872556",
-      "generatedAt": "2026-12-22T07:03:02.391850888Z"
+      "adjustedBidUsd": "31.46920446",
+      "adjustedAskUsd": "31.47945501",
+      "adjustedMidUsd": "31.47432974",
+      "generatedAt": "2026-12-22T14:58:57.847794286Z"
     },
     "0x15cd20759ce7f3285c29a319de2d1a2e098c6f43": {
-      "rawBidUsd": "165.76",
-      "rawAskUsd": "165.95",
+      "rawBidUsd": "164.37",
+      "rawAskUsd": "164.39",
       "currentMultiplier": "1.001854826348033120",
-      "adjustedBidUsd": "166.06745602",
-      "adjustedAskUsd": "166.25780843",
-      "adjustedMidUsd": "166.16263223",
-      "generatedAt": "2026-12-22T07:03:05.072427963Z"
+      "adjustedBidUsd": "164.67487781",
+      "adjustedAskUsd": "164.69491490",
+      "adjustedMidUsd": "164.68489636",
+      "generatedAt": "2026-12-22T14:59:06.891663401Z"
     },
     "0xf23250dac154d05bb671cb0d0ebef3c635c79ce2": {
-      "rawBidUsd": "112.12",
-      "rawAskUsd": "112.94",
+      "rawBidUsd": "112.41",
+      "rawAskUsd": "112.51",
       "currentMultiplier": "1.012382312939883551",
-      "adjustedBidUsd": "113.50830493",
-      "adjustedAskUsd": "114.33845842",
-      "adjustedMidUsd": "113.92338168",
-      "generatedAt": "2026-12-22T07:03:07.316912560Z"
+      "adjustedBidUsd": "113.80189580",
+      "adjustedAskUsd": "113.90313403",
+      "adjustedMidUsd": "113.85251492",
+      "generatedAt": "2026-12-22T14:59:08.782946881Z"
     },
     "0x408c14038a04f7bd235329e26d2bf569ee20e250": {
-      "rawBidUsd": "12.83",
-      "rawAskUsd": "12.88",
+      "rawBidUsd": "12.94",
+      "rawAskUsd": "12.95",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "12.83000000",
-      "adjustedAskUsd": "12.88000000",
-      "adjustedMidUsd": "12.85500000",
-      "generatedAt": "2026-12-22T07:03:15.567502665Z"
+      "adjustedBidUsd": "12.94000000",
+      "adjustedAskUsd": "12.95000000",
+      "adjustedMidUsd": "12.94500000",
+      "generatedAt": "2026-12-22T14:59:08.930392635Z"
     },
     "0x98e75885157c80992a8d41b696d8c9c6fb30a926": {
-      "rawBidUsd": "12.93",
-      "rawAskUsd": "12.94",
+      "rawBidUsd": "12.87",
+      "rawAskUsd": "12.88",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "12.93000000",
-      "adjustedAskUsd": "12.94000000",
-      "adjustedMidUsd": "12.93500000",
-      "generatedAt": "2026-12-22T07:03:12.117356596Z"
+      "adjustedBidUsd": "12.87000000",
+      "adjustedAskUsd": "12.88000000",
+      "adjustedMidUsd": "12.87500000",
+      "generatedAt": "2026-12-22T14:59:06.157613652Z"
     },
     "0x1d11f0496982706c5e14a514d4e79f2e6bde4516": {
-      "rawBidUsd": "2.71",
-      "rawAskUsd": "2.74",
+      "rawBidUsd": "2.63",
+      "rawAskUsd": "2.64",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "2.71000000",
-      "adjustedAskUsd": "2.74000000",
-      "adjustedMidUsd": "2.72500000",
-      "generatedAt": "2026-12-22T07:03:08.557553742Z"
+      "adjustedBidUsd": "2.63000000",
+      "adjustedAskUsd": "2.64000000",
+      "adjustedMidUsd": "2.63500000",
+      "generatedAt": "2026-12-22T14:59:07.875362611Z"
     },
     "0x2d427692e928fa156ec22acfabafa0447c5805b7": {
-      "rawBidUsd": "10.11",
-      "rawAskUsd": "10.21",
+      "rawBidUsd": "9.79",
+      "rawAskUsd": "9.81",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "10.11000000",
-      "adjustedAskUsd": "10.21000000",
-      "adjustedMidUsd": "10.16000000",
-      "generatedAt": "2026-12-22T07:03:08.256647209Z"
+      "adjustedBidUsd": "9.79000000",
+      "adjustedAskUsd": "9.81000000",
+      "adjustedMidUsd": "9.80000000",
+      "generatedAt": "2026-12-22T14:59:04.853813601Z"
     },
     "0x5e81213613b6b86eab4c6c50d718d34359459786": {
-      "rawBidUsd": "210.16",
-      "rawAskUsd": "210.45",
+      "rawBidUsd": "210.13",
+      "rawAskUsd": "210.3",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "210.16000000",
-      "adjustedAskUsd": "210.45000000",
-      "adjustedMidUsd": "210.30500000",
-      "generatedAt": "2026-12-22T07:03:06.530307598Z"
+      "adjustedBidUsd": "210.13000000",
+      "adjustedAskUsd": "210.30000000",
+      "adjustedMidUsd": "210.21500000",
+      "generatedAt": "2026-12-22T14:58:59.375814481Z"
     },
     "0xccee82fe024c36fa15e1005ede3e9e4787e23d09": {
-      "rawBidUsd": "13.34",
-      "rawAskUsd": "13.35",
+      "rawBidUsd": "13.6",
+      "rawAskUsd": "13.62",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "13.34000000",
-      "adjustedAskUsd": "13.35000000",
-      "adjustedMidUsd": "13.34500000",
-      "generatedAt": "2026-12-22T07:03:17.854671703Z"
+      "adjustedBidUsd": "13.60000000",
+      "adjustedAskUsd": "13.62000000",
+      "adjustedMidUsd": "13.61000000",
+      "generatedAt": "2026-12-22T14:59:11.223070215Z"
     },
     "0x116f00968269b7bfbad4109ce591d6e74c0601d4": {
-      "rawBidUsd": "390",
-      "rawAskUsd": "390.38",
+      "rawBidUsd": "386.87",
+      "rawAskUsd": "387.99",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "390.00000000",
-      "adjustedAskUsd": "390.38000000",
-      "adjustedMidUsd": "390.19000000",
-      "generatedAt": "2026-12-22T07:03:11.971271487Z"
+      "adjustedBidUsd": "386.87000000",
+      "adjustedAskUsd": "387.99000000",
+      "adjustedMidUsd": "387.43000000",
+      "generatedAt": "2026-12-22T14:59:10.741787196Z"
     },
     "0x980dcf6766fa79f5cf0c4aadb3ab477ff15a9619": {
-      "rawBidUsd": "282.23",
-      "rawAskUsd": "282.52",
+      "rawBidUsd": "280.89",
+      "rawAskUsd": "281.12",
       "currentMultiplier": "1.004738628111767088",
-      "adjustedBidUsd": "283.56738301",
-      "adjustedAskUsd": "283.85875721",
-      "adjustedMidUsd": "283.71307011",
-      "generatedAt": "2026-12-22T07:03:16.685577417Z"
+      "adjustedBidUsd": "282.22103325",
+      "adjustedAskUsd": "282.45212313",
+      "adjustedMidUsd": "282.33657819",
+      "generatedAt": "2026-12-22T14:59:01.206145304Z"
     },
     "0x43b07d15ce533bec5476d70c22a78a1b2b662155": {
-      "rawBidUsd": "239.9",
-      "rawAskUsd": "240.12",
+      "rawBidUsd": "248.15",
+      "rawAskUsd": "248.55",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "239.90000000",
-      "adjustedAskUsd": "240.12000000",
-      "adjustedMidUsd": "240.01000000",
-      "generatedAt": "2026-12-22T07:03:08.739988397Z"
+      "adjustedBidUsd": "248.15000000",
+      "adjustedAskUsd": "248.55000000",
+      "adjustedMidUsd": "248.35000000",
+      "generatedAt": "2026-12-22T14:59:06.660845870Z"
     },
     "0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e": {
-      "rawBidUsd": "328.95",
-      "rawAskUsd": "329.03",
+      "rawBidUsd": "330.57",
+      "rawAskUsd": "330.65",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "328.95000000",
-      "adjustedAskUsd": "329.03000000",
-      "adjustedMidUsd": "328.99000000",
-      "generatedAt": "2026-12-22T07:03:10.569597208Z"
+      "adjustedBidUsd": "330.57000000",
+      "adjustedAskUsd": "330.65000000",
+      "adjustedMidUsd": "330.61000000",
+      "generatedAt": "2026-12-22T14:59:07.904751027Z"
     },
     "0x84cab63bc87912e71ad199ff14a0ba45de68fef8": {
-      "rawBidUsd": "125",
-      "rawAskUsd": "125.02",
+      "rawBidUsd": "124.18",
+      "rawAskUsd": "124.22",
       "currentMultiplier": "1.000060353549285624",
-      "adjustedBidUsd": "125.00754419",
-      "adjustedAskUsd": "125.02754540",
-      "adjustedMidUsd": "125.01754480",
-      "generatedAt": "2026-12-22T07:03:17.561207468Z"
+      "adjustedBidUsd": "124.18749470",
+      "adjustedAskUsd": "124.22749712",
+      "adjustedMidUsd": "124.20749591",
+      "generatedAt": "2026-12-22T14:59:10.628035484Z"
     },
     "0x48e39e56acdba37b09020c0b734a613c9a2f100a": {
-      "rawBidUsd": "13.1",
-      "rawAskUsd": "13.17",
+      "rawBidUsd": "13.13",
+      "rawAskUsd": "13.14",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "13.10000000",
-      "adjustedAskUsd": "13.17000000",
+      "adjustedBidUsd": "13.13000000",
+      "adjustedAskUsd": "13.14000000",
       "adjustedMidUsd": "13.13500000",
-      "generatedAt": "2026-12-22T07:03:21.073250533Z"
+      "generatedAt": "2026-12-22T14:59:09.099567610Z"
     },
     "0xfde6b5d9bb419b10c23268c74e369abff39c0460": {
-      "rawBidUsd": "2.47",
-      "rawAskUsd": "2.53",
+      "rawBidUsd": "2.42",
+      "rawAskUsd": "2.43",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "2.47000000",
-      "adjustedAskUsd": "2.53000000",
-      "adjustedMidUsd": "2.50000000",
-      "generatedAt": "2026-12-22T07:03:18.125996175Z"
+      "adjustedBidUsd": "2.42000000",
+      "adjustedAskUsd": "2.43000000",
+      "adjustedMidUsd": "2.42500000",
+      "generatedAt": "2026-12-22T14:59:12.630284851Z"
     },
     "0x329fcaceb9ad6f9580dd5f643fed0646900d043c": {
-      "rawBidUsd": "610",
-      "rawAskUsd": "613.66",
+      "rawBidUsd": "613.31",
+      "rawAskUsd": "613.87",
       "currentMultiplier": "1.004018449123544518",
-      "adjustedBidUsd": "612.45125397",
-      "adjustedAskUsd": "616.12596149",
-      "adjustedMidUsd": "614.28860773",
-      "generatedAt": "2026-12-22T07:03:22.074129491Z"
+      "adjustedBidUsd": "615.77455503",
+      "adjustedAskUsd": "616.33680536",
+      "adjustedMidUsd": "616.05568020",
+      "generatedAt": "2026-12-22T14:59:01.392730650Z"
     },
     "0x1cdad396db64bda184d5182a97dd9b3c62100b7d": {
-      "rawBidUsd": "133",
-      "rawAskUsd": "134.34",
+      "rawBidUsd": "133.33",
+      "rawAskUsd": "134.01",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "133.00000000",
-      "adjustedAskUsd": "134.34000000",
+      "adjustedBidUsd": "133.33000000",
+      "adjustedAskUsd": "134.01000000",
       "adjustedMidUsd": "133.67000000",
-      "generatedAt": "2026-12-22T07:03:19.194653623Z"
+      "generatedAt": "2026-12-22T14:59:16.301259881Z"
     },
     "0xbbd09f72b025360fee5c928053dca6248d35be54": {
-      "rawBidUsd": "69.06",
-      "rawAskUsd": "69.18",
+      "rawBidUsd": "67.17",
+      "rawAskUsd": "67.19",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "69.06000000",
-      "adjustedAskUsd": "69.18000000",
-      "adjustedMidUsd": "69.12000000",
-      "generatedAt": "2026-12-22T07:03:14.162639750Z"
+      "adjustedBidUsd": "67.17000000",
+      "adjustedAskUsd": "67.19000000",
+      "adjustedMidUsd": "67.18000000",
+      "generatedAt": "2026-12-22T14:59:16.794504952Z"
     },
     "0x63b814ddbd6bf339f25fed8c36158a008d5b373e": {
-      "rawBidUsd": "348.01",
-      "rawAskUsd": "349.94",
+      "rawBidUsd": "348",
+      "rawAskUsd": "348.13",
       "currentMultiplier": "1.001049053505552371",
-      "adjustedBidUsd": "348.37508111",
-      "adjustedAskUsd": "350.30710578",
-      "adjustedMidUsd": "349.34109345",
-      "generatedAt": "2026-12-22T07:03:23.578332171Z"
+      "adjustedBidUsd": "348.36507062",
+      "adjustedAskUsd": "348.49520700",
+      "adjustedMidUsd": "348.43013881",
+      "generatedAt": "2026-12-22T14:59:16.402408716Z"
     },
     "0x237c16d66590f67b886d978acd362eaead8b18c7": {
-      "rawBidUsd": "160.7",
-      "rawAskUsd": "170.73",
+      "rawBidUsd": "162.3",
+      "rawAskUsd": "163",
       "currentMultiplier": "1.000396811938273698",
-      "adjustedBidUsd": "160.76376768",
-      "adjustedAskUsd": "170.79774770",
-      "adjustedMidUsd": "165.78075769",
-      "generatedAt": "2026-12-22T07:03:21.542497174Z"
+      "adjustedBidUsd": "162.36440258",
+      "adjustedAskUsd": "163.06468035",
+      "adjustedMidUsd": "162.71454147",
+      "generatedAt": "2026-12-22T14:59:17.797189482Z"
     },
     "0xcef9027c7d6985b85f0ba431125073529a947a68": {
-      "rawBidUsd": "3.94",
-      "rawAskUsd": "3.95",
+      "rawBidUsd": "3.88",
+      "rawAskUsd": "3.89",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "3.94000000",
-      "adjustedAskUsd": "3.95000000",
-      "adjustedMidUsd": "3.94500000",
-      "generatedAt": "2026-12-22T07:03:21.288685857Z"
+      "adjustedBidUsd": "3.88000000",
+      "adjustedAskUsd": "3.89000000",
+      "adjustedMidUsd": "3.88500000",
+      "generatedAt": "2026-12-22T14:59:17.131741212Z"
     },
     "0x373c06c4f7bde527d7dae4ba169e42b55e393ced": {
-      "rawBidUsd": "3.57",
-      "rawAskUsd": "3.61",
+      "rawBidUsd": "3.55",
+      "rawAskUsd": "3.56",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "3.57000000",
-      "adjustedAskUsd": "3.61000000",
-      "adjustedMidUsd": "3.59000000",
-      "generatedAt": "2026-12-22T07:03:24.010042134Z"
+      "adjustedBidUsd": "3.55000000",
+      "adjustedAskUsd": "3.56000000",
+      "adjustedMidUsd": "3.55500000",
+      "generatedAt": "2026-12-22T14:59:17.780051281Z"
     },
     "0xeb61c0ed490a367d4e3631ccf8a74b3bfc7e775d": {
-      "rawBidUsd": "316.97",
-      "rawAskUsd": "319",
+      "rawBidUsd": "319.14",
+      "rawAskUsd": "320.32",
       "currentMultiplier": "1.003155193685416583",
-      "adjustedBidUsd": "317.97010174",
-      "adjustedAskUsd": "320.00650679",
-      "adjustedMidUsd": "318.98830427",
-      "generatedAt": "2026-12-22T07:03:15.728532847Z"
+      "adjustedBidUsd": "320.14694851",
+      "adjustedAskUsd": "321.33067164",
+      "adjustedMidUsd": "320.73881008",
+      "generatedAt": "2026-12-22T14:59:04.477953161Z"
     },
     "0x44c4f142009036cf477ed2d09932051843137cf1": {
-      "rawBidUsd": "87.51",
-      "rawAskUsd": "88.09",
+      "rawBidUsd": "88.2",
+      "rawAskUsd": "88.31",
       "currentMultiplier": "1.001919240671644579",
-      "adjustedBidUsd": "87.67795275",
-      "adjustedAskUsd": "88.25906591",
-      "adjustedMidUsd": "87.96850933",
-      "generatedAt": "2026-12-22T07:03:26.023756364Z"
+      "adjustedBidUsd": "88.36927703",
+      "adjustedAskUsd": "88.47948814",
+      "adjustedMidUsd": "88.42438259",
+      "generatedAt": "2026-12-22T14:59:11.593154861Z"
     },
     "0x25c288e6d899b9bc30160965ad9644c67e73be0c": {
-      "rawBidUsd": "12.51",
-      "rawAskUsd": "12.53",
+      "rawBidUsd": "12.42",
+      "rawAskUsd": "12.43",
       "currentMultiplier": "1.008519908965636470",
-      "adjustedBidUsd": "12.61658406",
-      "adjustedAskUsd": "12.63675446",
-      "adjustedMidUsd": "12.62666926",
-      "generatedAt": "2026-12-22T07:03:21.976611911Z"
+      "adjustedBidUsd": "12.52581727",
+      "adjustedAskUsd": "12.53590247",
+      "adjustedMidUsd": "12.53085987",
+      "generatedAt": "2026-12-22T14:59:15.385260314Z"
     },
     "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b": {
-      "rawBidUsd": "3.5",
-      "rawAskUsd": "3.52",
+      "rawBidUsd": "3.49",
+      "rawAskUsd": "3.51",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "3.50000000",
-      "adjustedAskUsd": "3.52000000",
-      "adjustedMidUsd": "3.51000000",
-      "generatedAt": "2026-12-22T07:03:26.660526416Z"
+      "adjustedBidUsd": "3.49000000",
+      "adjustedAskUsd": "3.51000000",
+      "adjustedMidUsd": "3.50000000",
+      "generatedAt": "2026-12-22T14:59:19.177933698Z"
     },
     "0x7c04e6a3368f2a1de3874f0e80d2e0a1a9915da6": {
-      "rawBidUsd": "106.51",
-      "rawAskUsd": "106.66",
+      "rawBidUsd": "105.81",
+      "rawAskUsd": "106",
       "currentMultiplier": "1.001601972014509993",
-      "adjustedBidUsd": "106.68062604",
-      "adjustedAskUsd": "106.83086634",
-      "adjustedMidUsd": "106.75574619",
-      "generatedAt": "2026-12-22T07:03:26.506947366Z"
+      "adjustedBidUsd": "105.97950466",
+      "adjustedAskUsd": "106.16980903",
+      "adjustedMidUsd": "106.07465685",
+      "generatedAt": "2026-12-22T14:59:11.198692382Z"
     },
     "0xfa78c12e6488814a0262e4e802749a4a737d5fb7": {
-      "rawBidUsd": "187.15",
-      "rawAskUsd": "187.5",
+      "rawBidUsd": "183.86",
+      "rawAskUsd": "184.08",
       "currentMultiplier": "1.000526714022785164",
-      "adjustedBidUsd": "187.24857453",
-      "adjustedAskUsd": "187.59875888",
-      "adjustedMidUsd": "187.42366671",
-      "generatedAt": "2026-12-22T07:03:21.456811985Z"
+      "adjustedBidUsd": "183.95684164",
+      "adjustedAskUsd": "184.17695752",
+      "adjustedMidUsd": "184.06689958",
+      "generatedAt": "2026-12-22T14:59:20.866934783Z"
     },
     "0x4d21483a44bf67a86b77e3da301411880797d452": {
-      "rawBidUsd": "160.75",
-      "rawAskUsd": "160.79",
+      "rawBidUsd": "160.25",
+      "rawAskUsd": "160.42",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "160.75000000",
-      "adjustedAskUsd": "160.79000000",
-      "adjustedMidUsd": "160.77000000",
-      "generatedAt": "2026-12-22T07:03:19.366602387Z"
+      "adjustedBidUsd": "160.25000000",
+      "adjustedAskUsd": "160.42000000",
+      "adjustedMidUsd": "160.33500000",
+      "generatedAt": "2026-12-22T14:59:17.685391849Z"
     },
     "0xae517a2903e68bd929dfd15be875f8369d53e94a": {
-      "rawBidUsd": "278",
-      "rawAskUsd": "278.44",
+      "rawBidUsd": "279.55",
+      "rawAskUsd": "279.75",
       "currentMultiplier": "1.001050143893064654",
-      "adjustedBidUsd": "278.29194000",
-      "adjustedAskUsd": "278.73240207",
-      "adjustedMidUsd": "278.51217104",
-      "generatedAt": "2026-12-22T07:03:20.485454914Z"
+      "adjustedBidUsd": "279.84356773",
+      "adjustedAskUsd": "280.04377775",
+      "adjustedMidUsd": "279.94367274",
+      "generatedAt": "2026-12-22T14:59:20.602654579Z"
     },
     "0x072f979c2cac8e1391b0162a87fee094bf8744a0": {
-      "rawBidUsd": "450.18",
-      "rawAskUsd": "450.5",
+      "rawBidUsd": "441.64",
+      "rawAskUsd": "441.86",
       "currentMultiplier": "1.001859144466311006",
-      "adjustedBidUsd": "451.01694966",
-      "adjustedAskUsd": "451.33754458",
-      "adjustedMidUsd": "451.17724712",
-      "generatedAt": "2026-12-22T07:03:24.882154040Z"
+      "adjustedBidUsd": "442.46107256",
+      "adjustedAskUsd": "442.68148157",
+      "adjustedMidUsd": "442.57127707",
+      "generatedAt": "2026-12-22T14:59:17.131621383Z"
     },
     "0x7066a64c24e4206cd62e83bf198c1e7eb361f51e": {
-      "rawBidUsd": "26.28",
-      "rawAskUsd": "26.31",
+      "rawBidUsd": "26.2",
+      "rawAskUsd": "26.21",
       "currentMultiplier": "1.010110827092460624",
-      "adjustedBidUsd": "26.54571254",
-      "adjustedAskUsd": "26.57601586",
-      "adjustedMidUsd": "26.56086420",
-      "generatedAt": "2026-12-22T07:03:16.322367874Z"
+      "adjustedBidUsd": "26.46490367",
+      "adjustedAskUsd": "26.47500478",
+      "adjustedMidUsd": "26.46995423",
+      "generatedAt": "2026-12-22T14:59:19.329774424Z"
     },
     "0x8cf07c5a878945185d327aaa6e33faa95f95e7bf": {
-      "rawBidUsd": "33.88",
-      "rawAskUsd": "34.07",
+      "rawBidUsd": "33.44",
+      "rawAskUsd": "33.47",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "33.88000000",
-      "adjustedAskUsd": "34.07000000",
-      "adjustedMidUsd": "33.97500000",
-      "generatedAt": "2026-12-22T07:03:24.805519709Z"
+      "adjustedBidUsd": "33.44000000",
+      "adjustedAskUsd": "33.47000000",
+      "adjustedMidUsd": "33.45500000",
+      "generatedAt": "2026-12-22T14:59:19.905583310Z"
     },
     "0xb1cc0ec7db69cf43539119814df40071b9d61793": {
-      "rawBidUsd": "69.02",
-      "rawAskUsd": "69.11",
+      "rawBidUsd": "69.77",
+      "rawAskUsd": "69.91",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "69.02000000",
-      "adjustedAskUsd": "69.11000000",
-      "adjustedMidUsd": "69.06500000",
-      "generatedAt": "2026-12-22T07:03:21.060232813Z"
+      "adjustedBidUsd": "69.77000000",
+      "adjustedAskUsd": "69.91000000",
+      "adjustedMidUsd": "69.84000000",
+      "generatedAt": "2026-12-22T14:59:17.660878390Z"
     },
     "0xacef2e09adb47ad6abebad9ff06689e60615c2b6": {
-      "rawBidUsd": "51.58",
-      "rawAskUsd": "52.03",
+      "rawBidUsd": "52.1",
+      "rawAskUsd": "52.11",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "51.58000000",
-      "adjustedAskUsd": "52.03000000",
-      "adjustedMidUsd": "51.80500000",
-      "generatedAt": "2026-12-22T07:03:26.549561042Z"
+      "adjustedBidUsd": "52.10000000",
+      "adjustedAskUsd": "52.11000000",
+      "adjustedMidUsd": "52.10500000",
+      "generatedAt": "2026-12-22T14:59:25.307935583Z"
     },
     "0x12e3c047bf9aecaf9ddc98c05c31bfd1dd043993": {
-      "rawBidUsd": "21.17",
-      "rawAskUsd": "22.33",
+      "rawBidUsd": "21.77",
+      "rawAskUsd": "21.81",
       "currentMultiplier": "1.008179052612810442",
-      "adjustedBidUsd": "21.34315054",
-      "adjustedAskUsd": "22.51263824",
-      "adjustedMidUsd": "21.92789439",
-      "generatedAt": "2026-12-22T07:03:18.800652378Z"
+      "adjustedBidUsd": "21.94805798",
+      "adjustedAskUsd": "21.98838514",
+      "adjustedMidUsd": "21.96822156",
+      "generatedAt": "2026-12-22T14:59:11.864097099Z"
     },
     "0x8005d266423c7ea827372c9c864491e5786600ea": {
-      "rawBidUsd": "1333.57",
-      "rawAskUsd": "1334.97",
+      "rawBidUsd": "1314.36",
+      "rawAskUsd": "1314.98",
       "currentMultiplier": "1.000839971034982527",
-      "adjustedBidUsd": "1334.69016017",
-      "adjustedAskUsd": "1336.09133613",
-      "adjustedMidUsd": "1335.39074815",
-      "generatedAt": "2026-12-22T07:03:22.861622914Z"
+      "adjustedBidUsd": "1315.46402433",
+      "adjustedAskUsd": "1316.08454511",
+      "adjustedMidUsd": "1315.77428472",
+      "generatedAt": "2026-12-22T14:59:26.319377222Z"
     },
     "0x7f0abef0c07280f82c6a08ead09ded6bae2c13fc": {
-      "rawBidUsd": "124.05",
-      "rawAskUsd": "124.12",
+      "rawBidUsd": "123.82",
+      "rawAskUsd": "123.83",
       "currentMultiplier": "1.077152388608897632",
-      "adjustedBidUsd": "133.62075381",
-      "adjustedAskUsd": "133.69615447",
-      "adjustedMidUsd": "133.65845414",
-      "generatedAt": "2026-12-22T07:03:25.282787516Z"
+      "adjustedBidUsd": "133.37300876",
+      "adjustedAskUsd": "133.38378028",
+      "adjustedMidUsd": "133.37839452",
+      "generatedAt": "2026-12-22T14:59:21.891265183Z"
     },
     "0x40e7a279850e443f582059ae5dc1c3b6563e6395": {
-      "rawBidUsd": "29.5",
-      "rawAskUsd": "29.79",
+      "rawBidUsd": "28.81",
+      "rawAskUsd": "28.91",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "29.50000000",
-      "adjustedAskUsd": "29.79000000",
-      "adjustedMidUsd": "29.64500000",
-      "generatedAt": "2026-12-22T07:03:29.414962670Z"
+      "adjustedBidUsd": "28.81000000",
+      "adjustedAskUsd": "28.91000000",
+      "adjustedMidUsd": "28.86000000",
+      "generatedAt": "2026-12-22T14:59:27.310476893Z"
     },
     "0x3b14c39e89d60d627b42a1a4ca45b5bb45fc12e2": {
-      "rawBidUsd": "58.75",
-      "rawAskUsd": "58.8",
+      "rawBidUsd": "57.5",
+      "rawAskUsd": "57.53",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "58.75000000",
-      "adjustedAskUsd": "58.80000000",
-      "adjustedMidUsd": "58.77500000",
-      "generatedAt": "2026-12-22T07:03:29.251959663Z"
+      "adjustedBidUsd": "57.50000000",
+      "adjustedAskUsd": "57.53000000",
+      "adjustedMidUsd": "57.51500000",
+      "generatedAt": "2026-12-22T14:59:14.205559884Z"
     },
     "0x75742c18bc1f1c5c5f448f4c9d9c6f66dafaaa38": {
-      "rawBidUsd": "142.38",
-      "rawAskUsd": "142.41",
+      "rawBidUsd": "139.19",
+      "rawAskUsd": "139.2",
       "currentMultiplier": "3.004572590126348759",
-      "adjustedBidUsd": "427.79104538",
-      "adjustedAskUsd": "427.88118256",
-      "adjustedMidUsd": "427.83611397",
-      "generatedAt": "2026-12-22T07:03:25.642528450Z"
+      "adjustedBidUsd": "418.20645882",
+      "adjustedAskUsd": "418.23650455",
+      "adjustedMidUsd": "418.22148169",
+      "generatedAt": "2026-12-22T14:59:14.286798927Z"
     },
     "0xa5d4968421ba94814be3b136b15cf422101ac1a3": {
-      "rawBidUsd": "10.85",
-      "rawAskUsd": "10.88",
+      "rawBidUsd": "10.52",
+      "rawAskUsd": "10.53",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "10.85000000",
-      "adjustedAskUsd": "10.88000000",
-      "adjustedMidUsd": "10.86500000",
-      "generatedAt": "2026-12-22T07:03:29.771334372Z"
+      "adjustedBidUsd": "10.52000000",
+      "adjustedAskUsd": "10.53000000",
+      "adjustedMidUsd": "10.52500000",
+      "generatedAt": "2026-12-22T14:59:16.329841760Z"
     },
     "0x57b0030166db0c31690d1a5aa167e2e26e2c29a4": {
-      "rawBidUsd": "183.5",
-      "rawAskUsd": "183.78",
+      "rawBidUsd": "177.87",
+      "rawAskUsd": "178.07",
       "currentMultiplier": "1.001841362801426011",
-      "adjustedBidUsd": "183.83789007",
-      "adjustedAskUsd": "184.11840566",
-      "adjustedMidUsd": "183.97814787",
-      "generatedAt": "2026-12-22T07:03:26.617588480Z"
+      "adjustedBidUsd": "178.19752320",
+      "adjustedAskUsd": "178.39789147",
+      "adjustedMidUsd": "178.29770734",
+      "generatedAt": "2026-12-22T14:59:28.474782207Z"
     },
     "0xc6cbad1016b38b797610c25e1dc7d95988b1f362": {
-      "rawBidUsd": "250.7",
-      "rawAskUsd": "251.98",
+      "rawBidUsd": "252.66",
+      "rawAskUsd": "252.68",
       "currentMultiplier": "1.032769854745640387",
-      "adjustedBidUsd": "258.91540258",
-      "adjustedAskUsd": "260.23734800",
-      "adjustedMidUsd": "259.57637529",
-      "generatedAt": "2026-12-22T07:03:34.890093132Z"
+      "adjustedBidUsd": "260.93963150",
+      "adjustedAskUsd": "260.96028690",
+      "adjustedMidUsd": "260.94995920",
+      "generatedAt": "2026-12-22T14:59:24.747646158Z"
     },
     "0xa4f319104089fe321dc8093c6e707d4fe190a988": {
-      "rawBidUsd": "80.91",
-      "rawAskUsd": "81.46",
+      "rawBidUsd": "80.36",
+      "rawAskUsd": "80.46",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "80.91000000",
-      "adjustedAskUsd": "81.46000000",
-      "adjustedMidUsd": "81.18500000",
-      "generatedAt": "2026-12-22T07:03:28.687593281Z"
+      "adjustedBidUsd": "80.36000000",
+      "adjustedAskUsd": "80.46000000",
+      "adjustedMidUsd": "80.41000000",
+      "generatedAt": "2026-12-22T14:59:17.964166817Z"
     },
     "0xf53f66751b1eff985311b693531e3290f600c410": {
-      "rawBidUsd": "172.8",
-      "rawAskUsd": "173.05",
+      "rawBidUsd": "174.29",
+      "rawAskUsd": "174.5",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "172.80000000",
-      "adjustedAskUsd": "173.05000000",
-      "adjustedMidUsd": "172.92500000",
-      "generatedAt": "2026-12-22T07:03:22.855755032Z"
+      "adjustedBidUsd": "174.29000000",
+      "adjustedAskUsd": "174.50000000",
+      "adjustedMidUsd": "174.39500000",
+      "generatedAt": "2026-12-22T14:59:22.013143702Z"
     },
     "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e": {
-      "rawBidUsd": "8.82",
-      "rawAskUsd": "9.78",
+      "rawBidUsd": "9.03",
+      "rawAskUsd": "9.07",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "8.82000000",
-      "adjustedAskUsd": "9.78000000",
-      "adjustedMidUsd": "9.30000000",
-      "generatedAt": "2026-12-22T07:03:36.786461350Z"
+      "adjustedBidUsd": "9.03000000",
+      "adjustedAskUsd": "9.07000000",
+      "adjustedMidUsd": "9.05000000",
+      "generatedAt": "2026-12-22T14:59:17.376441607Z"
     },
     "0x62fd0668e10d8b72339be2dcf7643001688ff13b": {
-      "rawBidUsd": "166.68",
-      "rawAskUsd": "166.8",
+      "rawBidUsd": "161.05",
+      "rawAskUsd": "161.18",
       "currentMultiplier": "1.000151336736428647",
-      "adjustedBidUsd": "166.70522481",
-      "adjustedAskUsd": "166.82524297",
-      "adjustedMidUsd": "166.76523389",
-      "generatedAt": "2026-12-22T07:03:28.275245245Z"
+      "adjustedBidUsd": "161.07437278",
+      "adjustedAskUsd": "161.20439246",
+      "adjustedMidUsd": "161.13938262",
+      "generatedAt": "2026-12-22T14:59:26.573029358Z"
     },
     "0x03dfbbe0ac4e7bcdafd08ed41a400326b77d8c80": {
-      "rawBidUsd": "257.22",
-      "rawAskUsd": "257.5",
+      "rawBidUsd": "256.06",
+      "rawAskUsd": "256.16",
       "currentMultiplier": "1.003434073010087571",
-      "adjustedBidUsd": "258.10331226",
-      "adjustedAskUsd": "258.38427380",
-      "adjustedMidUsd": "258.24379303",
-      "generatedAt": "2026-12-22T07:03:38.589695454Z"
+      "adjustedBidUsd": "256.93932873",
+      "adjustedAskUsd": "257.03967214",
+      "adjustedMidUsd": "256.98950044",
+      "generatedAt": "2026-12-22T14:59:31.542793400Z"
     },
     "0x6e3dfd9f7e1649baa14d25cac18c94d62db10a54": {
-      "rawBidUsd": "2.8",
-      "rawAskUsd": "2.81",
+      "rawBidUsd": "2.65",
+      "rawAskUsd": "2.66",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "2.80000000",
-      "adjustedAskUsd": "2.81000000",
-      "adjustedMidUsd": "2.80500000",
-      "generatedAt": "2026-12-22T07:03:35.858555871Z"
+      "adjustedBidUsd": "2.65000000",
+      "adjustedAskUsd": "2.66000000",
+      "adjustedMidUsd": "2.65500000",
+      "generatedAt": "2026-12-22T14:59:32.326080659Z"
     },
     "0x92fd66527192e3e61d4ddd13322aa222de86f9b5": {
       "rawBidUsd": "100.3",
@@ -814,61 +814,61 @@
       "adjustedBidUsd": "101.70974851",
       "adjustedAskUsd": "101.71988906",
       "adjustedMidUsd": "101.71481879",
-      "generatedAt": "2026-12-22T07:03:32.518825372Z"
+      "generatedAt": "2026-12-22T14:59:19.463558198Z"
     },
     "0xea72ecca2d0f6bfa1394dbbcff85b52cd4233931": {
-      "rawBidUsd": "251.94",
-      "rawAskUsd": "252.27",
+      "rawBidUsd": "252.77",
+      "rawAskUsd": "253.02",
       "currentMultiplier": "4.000000000000000000",
-      "adjustedBidUsd": "1007.76000000",
-      "adjustedAskUsd": "1009.08000000",
-      "adjustedMidUsd": "1008.42000000",
-      "generatedAt": "2026-12-22T07:03:28.594693319Z"
+      "adjustedBidUsd": "1011.08000000",
+      "adjustedAskUsd": "1012.08000000",
+      "adjustedMidUsd": "1011.58000000",
+      "generatedAt": "2026-12-22T14:59:23.767965020Z"
     },
     "0xa249baf1063af884807c1e1400aef7784836917e": {
-      "rawBidUsd": "492.14",
-      "rawAskUsd": "493.17",
+      "rawBidUsd": "496.56",
+      "rawAskUsd": "497.12",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "492.14000000",
-      "adjustedAskUsd": "493.17000000",
-      "adjustedMidUsd": "492.65500000",
-      "generatedAt": "2026-12-22T07:03:27.897710573Z"
+      "adjustedBidUsd": "496.56000000",
+      "adjustedAskUsd": "497.12000000",
+      "adjustedMidUsd": "496.84000000",
+      "generatedAt": "2026-12-22T14:59:34.320061476Z"
     },
     "0x4e62068525ab11fe768e29dfd00ef909b9803016": {
-      "rawBidUsd": "90.14",
-      "rawAskUsd": "90.39",
+      "rawBidUsd": "89.71",
+      "rawAskUsd": "89.94",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "90.14000000",
-      "adjustedAskUsd": "90.39000000",
-      "adjustedMidUsd": "90.26500000",
-      "generatedAt": "2026-12-22T07:03:38.330961932Z"
+      "adjustedBidUsd": "89.71000000",
+      "adjustedAskUsd": "89.94000000",
+      "adjustedMidUsd": "89.82500000",
+      "generatedAt": "2026-12-22T14:59:23.573925153Z"
     },
     "0x0f17206447090e464c277571124dd2688e48aea9": {
-      "rawBidUsd": "161.54",
-      "rawAskUsd": "161.74",
+      "rawBidUsd": "158.56",
+      "rawAskUsd": "158.66",
       "currentMultiplier": "1.005087475701900574",
-      "adjustedBidUsd": "162.36183082",
-      "adjustedAskUsd": "162.56284832",
-      "adjustedMidUsd": "162.46233957",
-      "generatedAt": "2026-12-22T07:03:37.259958083Z"
+      "adjustedBidUsd": "159.36667015",
+      "adjustedAskUsd": "159.46717889",
+      "adjustedMidUsd": "159.41692452",
+      "generatedAt": "2026-12-22T14:59:28.716842385Z"
     },
     "0xf6589f11bc40b669e584073f428b05562f568733": {
-      "rawBidUsd": "5.78",
-      "rawAskUsd": "5.77",
+      "rawBidUsd": "5.79",
+      "rawAskUsd": "5.8",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "5.78000000",
-      "adjustedAskUsd": "5.77000000",
-      "adjustedMidUsd": "5.77500000",
-      "generatedAt": "2026-12-22T07:03:36.624946924Z"
+      "adjustedBidUsd": "5.79000000",
+      "adjustedAskUsd": "5.80000000",
+      "adjustedMidUsd": "5.79500000",
+      "generatedAt": "2026-12-22T14:59:21.664289009Z"
     },
     "0x756bc80af765c82da966a788858d65adf14f3793": {
-      "rawBidUsd": "8.09",
-      "rawAskUsd": "8.14",
+      "rawBidUsd": "8.03",
+      "rawAskUsd": "8.04",
       "currentMultiplier": "1.000000000000000000",
-      "adjustedBidUsd": "8.09000000",
-      "adjustedAskUsd": "8.14000000",
-      "adjustedMidUsd": "8.11500000",
-      "generatedAt": "2026-12-22T07:03:30.970729458Z"
+      "adjustedBidUsd": "8.03000000",
+      "adjustedAskUsd": "8.04000000",
+      "adjustedMidUsd": "8.03500000",
+      "generatedAt": "2026-12-22T14:59:27.537901845Z"
     }
   },
   "launches": [
